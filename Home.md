@@ -4,7 +4,7 @@ The repository is a collection of notes of my battles to getting software to wor
 
 ## LoRaWAN Gateway
 
-All steps required to get a LoRa Basics™ Station working on a RPi Zero-W and a RAK831 board.
+All the [steps](https://github.com/joshartman/Notes/wiki/LoRa-Basic-Station-Gateway) required to get a LoRa Basics™ Station working on a RPi Zero-W and a RAK831 board.
 
 ## LoRaWAN on Heltec LoRa ESP32 V2 and PlatformIO
 
