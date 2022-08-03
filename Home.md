@@ -8,4 +8,4 @@ All the [steps](https://github.com/joshartman/Notes/wiki/LoRa-Basic-Station-Gate
 
 ## LoRaWAN on Heltec LoRa ESP32 V2 and PlatformIO
 
-Required code to get LoRa working on a Heltec LoRa ESP32 V2 board with MCCI LoRaWAN LMIC library included in PlatformIO
+Required [code](https://github.com/joshartman/Notes/wiki/Heltec-LoRa-ESP32-V2-under-PlatformIO) to get LoRa working on a Heltec LoRa ESP32 V2 board with MCCI LoRaWAN LMIC library included in PlatformIO
