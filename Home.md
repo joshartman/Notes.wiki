@@ -9,3 +9,7 @@ All the [steps](https://github.com/joshartman/Notes/wiki/LoRa-Basic-Station-Gate
 ## LoRaWAN on Heltec LoRa ESP32 V2 and PlatformIO
 
 Required [code](https://github.com/joshartman/Notes/wiki/Heltec-LoRa-ESP32-V2-under-PlatformIO) to get LoRa working on a Heltec LoRa ESP32 V2 board with MCCI LoRaWAN LMIC library included in PlatformIO
+
+## Nethserver 7: Windows 11 22H2 fails to login
+
+Steps to work around the issue when Windows 11 update 22H2 are installed and it is not possible to logon to the AD domain anymore with Nethserver 7.
