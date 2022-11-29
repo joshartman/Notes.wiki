@@ -1,0 +1,1 @@
+The following [link](https://community.nethserver.org/t/domain-login-error-after-windows-11-22h2-update/20725/30) helped to get it working with a workaround.
