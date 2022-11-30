@@ -13,3 +13,7 @@ Required [code](https://github.com/joshartman/Notes/wiki/Heltec-LoRa-ESP32-V2-un
 ## Nethserver 7: Windows 11 22H2 fails to login
 
 [Steps](https://github.com/joshartman/Notes/wiki/Windows-11-update-22H2-and-Nethserver-7-fails-to-login) to work around the issue when Windows 11 update 22H2 are installed and it is not possible to logon to the AD domain anymore with Nethserver 7.
+
+## Install Docker on Almalinux
+
+[Steps](https://github.com/joshartman/Notes/wiki/Install-Docker-on-Almalinux-8) to install docker on an already installed Almalinux 8 or 9 system.
