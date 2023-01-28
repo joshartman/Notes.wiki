@@ -17,3 +17,7 @@ Required [code](https://github.com/joshartman/Notes/wiki/Heltec-LoRa-ESP32-V2-un
 ## Install Docker on Almalinux
 
 [Steps](https://github.com/joshartman/Notes/wiki/Install-Docker-on-Almalinux-8) to install docker on an already installed Almalinux 8 or 9 system.
+
+## Configure SIP for FreePBX via Fortigate to iWay
+
+[Steps](https://github.com/joshartman/Notes/wiki/FreePBX-Fortigate-SIP-iWay) to configure FreePBX and Fortigate for SIP to iWay.
