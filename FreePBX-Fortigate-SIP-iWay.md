@@ -24,6 +24,9 @@ config system session-helper
 show // you need to find the entry for SIP, usually 12, but it may vary
 delete 12 // or the number that you identified from the previous command
 ```
+Create a new "Firewall Policy" rule:
+![image](https://user-images.githubusercontent.com/6637577/215288723-ae8a8ce8-3931-48c1-bbb5-7332e0ceb28a.png)
 
+Reboot the device and it should be ready.
 
 
