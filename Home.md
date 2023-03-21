@@ -21,3 +21,7 @@ Required [code](https://github.com/joshartman/Notes/wiki/Heltec-LoRa-ESP32-V2-un
 ## Configure SIP for FreePBX via Fortigate to iWay
 
 [Steps](https://github.com/joshartman/Notes/wiki/FreePBX-Fortigate-SIP-iWay) to configure FreePBX and Fortigate for SIP to iWay.
+
+## Copy Printer settings in Mac
+
+[Steps](https://github.com/joshartman/Notes/wiki/Copy-Printer-settings-in-Mac) to copy the settings.
