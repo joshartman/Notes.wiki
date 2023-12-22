@@ -25,3 +25,7 @@ Required [code](https://github.com/joshartman/Notes/wiki/Heltec-LoRa-ESP32-V2-un
 ## Copy Printer settings in Mac
 
 [Steps](https://github.com/joshartman/Notes/wiki/Copy-Printer-settings-in-Mac) to copy the settings.
+
+## VirtualBox / Docker / Mongo / AVX
+
+[Steps](https://github.com/joshartman/Notes/wiki/VirtualBox---Mongo---AVX) top copy the settings
