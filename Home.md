@@ -28,4 +28,8 @@ Required [code](https://github.com/joshartman/Notes/wiki/Heltec-LoRa-ESP32-V2-un
 
 ## VirtualBox / Docker / Mongo / AVX
 
-[Steps](https://github.com/joshartman/Notes/wiki/VirtualBox---Mongo---AVX) top copy the settings
+[Steps](https://github.com/joshartman/Notes/wiki/VirtualBox---Mongo---AVX) top copy the settings.
+
+## Change certificates on a Unifi controller
+
+[Steps](https://www.jeroentielen.nl/ubiquiti-unifi-controller-ssl-certificate-creation-process/) for information.
