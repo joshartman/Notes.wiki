@@ -2,8 +2,9 @@
 
 The default OpenVPN encrytion is 128 bits and newer openvpn clients does not support this anymore.
 
-It is required to login to the USG controller and update the openvpn configuration:
+It is required to login to the USG controller via ssh and update the openvpn configuration:
 
+```
 $ configure 
 # show interfaces openvpn vtun64 
 # set interfaces openvpn vtun64 encryption aes256
@@ -11,3 +12,6 @@ $ configure
 # save
 # exit
 $
+```
+
+The login credentials are found on the WebGUI page.
