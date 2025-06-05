@@ -15,3 +15,5 @@ $
 ```
 
 The login credentials are found on the WebGUI page.
+
+See this page [page](https://community.ui.com/questions/USG-OpenVPN-Setup-and-Configuration-on-UniFi-Security-Gateway-Step-by-Step-Guide/f5cf041d-e6c6-4e04-a780-53ce180331a4) for more information.
