@@ -36,4 +36,4 @@ Required [code](https://github.com/joshartman/Notes/wiki/Heltec-LoRa-ESP32-V2-un
 
 ## Update OpenVPN on USG for latest versions of openvpn with deprecated encryption modules
 
-set interfaces openvpn vtun64 encryption aes256
+[Steps](https://github.com/joshartman/Notes/wiki/Update-OpenVPN-config-on-Unifi-for-AES256) to update the encryption.
