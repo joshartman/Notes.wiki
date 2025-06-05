@@ -33,3 +33,7 @@ Required [code](https://github.com/joshartman/Notes/wiki/Heltec-LoRa-ESP32-V2-un
 ## Change certificates on a Unifi controller
 
 [Steps](https://www.jeroentielen.nl/ubiquiti-unifi-controller-ssl-certificate-creation-process/) for information.
+
+## Update OpenVPN on USG for latest versions of openvpn with deprecated encryption modules
+
+set interfaces openvpn vtun64 encryption aes256
