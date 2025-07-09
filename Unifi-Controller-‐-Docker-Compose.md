@@ -9,6 +9,11 @@ controller
 mongo
 ```
 
+It also need a virtual network within the docker system:
+```
+docker network create unifi-net
+```
+
 ## MongoDB files
 These files are all under the "mongo" directory.
 
