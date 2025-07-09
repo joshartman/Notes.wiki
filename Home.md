@@ -37,3 +37,7 @@ Required [code](https://github.com/joshartman/Notes/wiki/Heltec-LoRa-ESP32-V2-un
 ## Update OpenVPN on USG for latest versions of openvpn with deprecated encryption modules
 
 [Steps](https://github.com/joshartman/Notes/wiki/Update-OpenVPN-config-on-Unifi-for-AES256) to update the encryption.
+
+## Setup a Unifi Controller on a docker system with compose
+
+[Steps](https://github.com/joshartman/Notes/wiki/Unifi-Controller-%E2%80%90-Docker-Compose)
