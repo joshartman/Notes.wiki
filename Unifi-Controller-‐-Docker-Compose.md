@@ -10,6 +10,7 @@ mongo
 ```
 
 ## MongoDB files
+These files are all under the "mongo" directory.
 
 docker-compose.yml:
 ```
@@ -74,3 +75,29 @@ MONGO_AUTHSOURCE=admin
 
 
 ## Unifi Controller files
+These files are all under the "controller" directory:
+
+docker-compose.yml:
+```
+```
+
+controller.env:
+```
+PUID=1000
+PGID=1000
+TZ=Etc/UTC
+MONGO_USER=unifi
+MONGO_PASS=<strong password for mongo unifi user>
+MONGO_HOST=unifi-db
+MONGO_PORT=27017
+MONGO_DBNAME=unifi
+MONGO_AUTHSOURCE=admin
+MEM_LIMIT=1024 #optional
+MEM_STARTUP=1024 #optional
+MONGO_TLS= #optional
+VIRTUAL_HOST=unifi.example.com
+VIRTUAL_PORT=8443
+VIRTUAL_PROTO=https
+LETSENCRYPT_HOST=unifi.example.com
+LETSENCRYPT_EMAIL=unifi@example.com
+```
