@@ -79,6 +79,36 @@ These files are all under the "controller" directory:
 
 docker-compose.yml:
 ```
+services:
+
+  unifi-network-application:
+    image: lscr.io/linuxserver/unifi-network-application:latest
+    container_name: unifi-network-application
+    env_file:
+      - controller.env
+    volumes:
+      - config:/config
+    ports:
+#      - 8443:8443
+      - 3478:3478/udp
+#      - 10001:10001/udp
+      - 8080:8080
+#      - 1900:1900/udp #optional
+#      - 8843:8843 #optional
+#      - 8880:8880 #optional
+#      - 6789:6789 #optional
+#      - 5514:5514/udp #optional
+    networks:
+      unifi:
+    restart: unless-stopped
+
+volumes:
+  config:
+
+networks:
+  unifi:
+    name: unifi-net
+    external: true
 ```
 
 controller.env:
