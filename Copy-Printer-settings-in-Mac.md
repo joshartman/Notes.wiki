@@ -8,3 +8,6 @@ cd ~/Library/Preferences/com.apple.print.custompresets.forprinter.HP_Color_Laser
 2. Install the printer on the new Mac
 3. Overwrite the Preference file from the copied Mac with the new name.
 4. Reboot the Mac (was the easiest)
+
+The same can be performed when copying settings from one printer to another:
+1. cp com.apple.print.custompresets.forprinter.TA_UTAX_5007ci.plist com.apple.print.custompresets.forprinter.TA_UTAX_5009ci.plist
